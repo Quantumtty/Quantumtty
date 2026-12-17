@@ -43,24 +43,6 @@ Linux (tty) · Visual Studio Code · Git · GitHub · Docker
 
 📂 Featured Projects
 
-<details>
-<summary><strong>✦ Project 1 — RAG Knowledge Assistant (Replace with your repo)</strong></summary>
-A retrieval-augmented generation pipeline for querying custom documents with grounded LLM responses.
-• Document chunking, embedding generation, and semantic vector search
-• Context-aware prompt assembly to reduce hallucinations
-• Command-line and API interface for fast local testing
-Skills: Python, LLMs, RAG, Vector Search, Embeddings.
-View repository
-</details>
-<details>
-<summary><strong>✦ Project 2 — LLM Workflow / Terminal Tool (Replace with your repo)</strong></summary>
-A lightweight developer utility built to streamline AI workflows directly from the Linux terminal.
-• Modular architecture for swapping models and prompts
-• Clean CLI output and structured logging
-• Built with maintainability and low overhead in mind
-Skills: Python, Linux, Bash, APIs, Git.
-View repository
-</details>
 
 ☾ Currently Exploring
 
