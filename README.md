@@ -1,5 +1,5 @@
 <p align="center">
-<img src="banner.png" alt="Quantumtty — quantum terminal developer banner" width="100%" />
+<img src="banner.jpg" alt="Quantumtty — quantum terminal developer banner" width="100%" />
 </p>
 <p align="center">
 <img src="https://img.shields.io/badge/Focus-AI%2FML%20%E2%80%A2%20RAG%20%E2%80%A2%20LLMs-8F63AA?style=flat-square&labelColor=241B2D" alt="Focus: AI/ML, RAG, LLMs" />
