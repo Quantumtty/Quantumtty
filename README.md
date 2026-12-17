@@ -51,16 +51,3 @@ Linux (tty) · Visual Studio Code · Git · GitHub · Docker
 • Building fast, terminal-friendly AI developer tools on Linux
 • Strengthening core computer science, algorithms, and system fundamentals
 
-📊 GitHub Activity
-
-<p align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=Quantumtty&show_icons=true&hide_rank=true&hide_border=true&bg_color=201725&title_color=C596E6&text_color=E8DFF0&icon_color=B986D9" alt="GitHub statistics" width="450" />
-</p>
-<p align="center">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Quantumtty&layout=compact&hide_border=true&bg_color=201725&title_color=C596E6&text_color=E8DFF0" alt="Languages used in public repositories" width="360" />
-</p>
-<sub>Activity cards are provided by an external service and may occasionally be unavailable. Language statistics reflect public repository code.</sub>
-<p align="center">
-<strong>✦ Code · Build · Learn ✦</strong><br />
-<sub>&gt;_ Thanks for visiting Quantumtty's corner of GitHub.</sub>
-</p>
